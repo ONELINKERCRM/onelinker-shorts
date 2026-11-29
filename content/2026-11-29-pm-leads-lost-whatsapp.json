@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-pm-leads-lost-whatsapp",
+  "scenes": [
+    {"type": "hook", "headline": ["Losing leads in", ["WhatsApp chats?", "blue"]], "sub": "Keep every lead in one place.", "voice": "Losing leads in busy WhatsApp chats? Here's how to keep every lead in one place, in four steps."},
+    {"type": "feature", "step": "Inbox", "headline": ["One lead inbox"], "screen": "screens/mk-combo-leads.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "First, leads from Meta forms, Instagram, Google Ads, your website and the portals all land in one inbox."},
+    {"type": "feature", "step": "Assign", "headline": ["Assign with rules"], "screen": "screens/mk-assignment.webp", "voice": "Then assignment rules send each new lead to the right agent, automatically."},
+    {"type": "feature", "step": "Stages", "headline": ["Track every stage"], "screen": "screens/mk-combo-lead.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "Each lead moves through stages, and every call and viewing is saved as an activity."},
+    {"type": "feature", "step": "Reply", "headline": ["Reply from your phone"], "screen": "screens/mk-m-leads.webp", "voice": "Agents get a notification, open the lead on their phone, and reply on WhatsApp in one tap."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No more lost chats. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "Stop Losing Real Estate Leads in WhatsApp | CRM Qatar #shorts",
+    "youtube": "Losing real estate leads in WhatsApp chats? OneLinker CRM gives agencies in Qatar one lead inbox for Meta forms, Instagram, Google Ads, the website and the portals, assigns leads to agents with rules, tracks lead stages and activities, and lets agents reply from the mobile app with one tap on WhatsApp. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #QatarRealEstate #Doha #LeadManagement #WhatsApp #RealEstateAgent #PropTech",
+    "instagram": "Leads getting lost in WhatsApp chats? 💬\n\nWith OneLinker CRM:\n✅ Every lead in one inbox: Meta forms, Instagram, Google Ads, website & portals\n✅ Assignment rules send each lead to the right agent\n✅ Lead stages + every call & viewing logged\n✅ Notifications on your phone\n✅ Reply on WhatsApp in one tap from the mobile app\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #realestateagent #propertyfinder #leadmanagement #lusail #thepearlqatar #proptech",
+    "linkedin": "How many leads does your agency lose in WhatsApp chats?\n\nWith OneLinker CRM:\n• One inbox for Meta forms, Instagram, Google Ads, your website and the portals\n• Assignment rules route each lead to the right agent\n• Lead stages and activities for every call and viewing\n• Agents reply from the mobile app with one tap on WhatsApp\n\nBuilt for real estate agencies in Qatar. Start a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #LeadManagement"
+  }
+}
