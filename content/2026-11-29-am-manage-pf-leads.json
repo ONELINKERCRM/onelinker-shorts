@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-29-am-manage-pf-leads",
+  "scenes": [
+    {"type": "hook", "headline": ["Managing Property", ["Finder leads?", "blue"]], "sub": "Handle them in four steps.", "voice": "How do you manage your Property Finder leads? Here's how to handle them in four simple steps."},
+    {"type": "feature", "step": "Connect", "headline": ["Connect the portals"], "screen": "screens/mk-portals.webp", "voice": "First, connect your Property Finder account to OneLinker, along with Qatar Living and Property Oryx."},
+    {"type": "feature", "step": "Inbox", "headline": ["One lead inbox"], "screen": "screens/mk-combo-leads.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "Every enquiry lands in one lead inbox, and goes straight to the agent on that listing."},
+    {"type": "feature", "step": "Follow up", "headline": ["Reply in one tap"], "screen": "screens/mk-m-lead.webp", "voice": "Your agent opens the lead on their phone, and replies with one tap on WhatsApp or call."},
+    {"type": "feature", "step": "Track", "headline": ["Track response time"], "screen": "screens/mk-combo-dashboard.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "And on the dashboard, managers see new leads, first response time and unassigned leads."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "Every Property Finder lead, handled. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "How to Manage Property Finder Leads | Real Estate CRM Qatar #shorts",
+    "youtube": "How do real estate agencies in Qatar manage Property Finder leads? With OneLinker CRM you connect Property Finder, Qatar Living and Property Oryx, every enquiry lands in one lead inbox and goes to the listing's agent, agents reply from the mobile app with WhatsApp and call buttons, and managers track first response time and unassigned leads. Start your free trial, no credit card: https://www.onelinker.ai\n\n#PropertyFinder #RealEstateCRM #QatarRealEstate #Doha #LeadManagement #RealEstateAgent #PropTech",
+    "instagram": "Property Finder leads slipping through the cracks? 📥\n\nWith OneLinker CRM:\n✅ Connect Property Finder, Qatar Living & Property Oryx\n✅ Every enquiry in one lead inbox\n✅ Property Finder leads go straight to the listing's agent\n✅ Reply in one tap on WhatsApp or call from the mobile app\n✅ Managers track first response time & unassigned leads\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#propertyfinder #realestatecrm #qatarrealestate #doha #dohaqatar #realestateagent #qatarliving #lusail #thepearlqatar #proptech",
+    "linkedin": "How does your agency handle Property Finder leads today?\n\nWith OneLinker CRM:\n• Connect Property Finder, Qatar Living and Property Oryx\n• Every enquiry lands in one lead inbox and goes to the listing's agent\n• Agents reply from the mobile app with WhatsApp and call buttons\n• Managers track first response time and unassigned leads\n\nBuilt for real estate agencies in Qatar. Start a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #PropertyFinder"
+  }
+}
