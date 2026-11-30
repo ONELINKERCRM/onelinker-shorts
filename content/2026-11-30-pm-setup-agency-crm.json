@@ -1,0 +1,17 @@
+{
+  "id": "2026-11-30-pm-setup-agency-crm",
+  "scenes": [
+    {"type": "hook", "headline": ["New to a", ["real estate CRM?", "blue"]], "sub": "Set up your agency in four steps.", "voice": "Thinking about a real estate CRM for your agency? Here's how to set one up in four simple steps."},
+    {"type": "feature", "step": "Connect", "headline": ["Connect the portals"], "screen": "screens/mk-portals.webp", "voice": "First, connect Property Finder, Qatar Living and Property Oryx to OneLinker."},
+    {"type": "feature", "step": "Team", "headline": ["Add your team"], "screen": "screens/mk-p-roles.webp", "voice": "Then add your agents and managers, and give each one the Admin, Manager or Agent role."},
+    {"type": "feature", "step": "Leads", "headline": ["Leads in one inbox"], "screen": "screens/mk-combo-leads.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "Now every lead from the portals, Meta forms and your website lands in one inbox."},
+    {"type": "feature", "step": "Dashboard", "headline": ["Watch the dashboard"], "screen": "screens/mk-combo-dashboard.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "And managers follow new leads, conversion rate and active listings on the dashboard."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No credit card needed. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "How to Set Up a Real Estate CRM in Qatar #shorts",
+    "youtube": "Setting up a real estate CRM for your agency in Qatar? With OneLinker CRM you connect Property Finder, Qatar Living and Property Oryx, add your team with Admin, Manager and Agent roles, get every lead in one inbox, and track new leads and conversion rate on the manager dashboard. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #QatarRealEstate #Doha #PropertyFinder #RealEstateAgent #RealEstateAgency #PropTech",
+    "instagram": "Setting up a CRM for your agency? Here's the 4-step version 👇\n\nWith OneLinker CRM:\n✅ Connect Property Finder, Qatar Living & Property Oryx\n✅ Add agents & managers with role-based access\n✅ Every lead in one inbox: portals, Meta forms & website\n✅ Manager dashboard: new leads, conversion rate, active listings\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #propertyfinder #realestateagent #qatarliving #lusail #thepearlqatar #proptech",
+    "linkedin": "Thinking about moving your agency onto a CRM?\n\nWith OneLinker CRM, setup is four steps:\n• Connect Property Finder, Qatar Living and Property Oryx\n• Add your team with Admin, Manager and Agent roles\n• Get every lead in one inbox\n• Track new leads and conversion rate on the manager dashboard\n\nBuilt for real estate agencies in Qatar. Start a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #RealEstateAgency"
+  }
+}
