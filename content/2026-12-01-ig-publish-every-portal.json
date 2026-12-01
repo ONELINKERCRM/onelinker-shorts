@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-01-ig-publish-every-portal",
+  "kind": "post",
+  "slides": [
+    {"layout": "cover", "eyebrow": "How-to · Qatar portals", "headline": ["Publish to", "every portal", ["in 4 steps", "blue"]], "sub": "Property Finder, Qatar Living, Property Oryx and your website. Save this.", "screen": "screens/mk-p-publish.webp"},
+    {"layout": "feature", "eyebrow": "01 · Add the property", "headline": ["Add it", ["once", "blue"]], "sub": "One form for photos, price and property details.", "screen": "screens/mk-combo-add.webp"},
+    {"layout": "feature", "eyebrow": "02 · Write with AI", "headline": ["Let AI write", ["the description", "blue"]], "sub": "AI drafts the listing title and description for you.", "screen": "screens/mk-p-ai.webp"},
+    {"layout": "feature", "eyebrow": "03 · Publish", "headline": ["Send it to", ["every portal", "blue"]], "sub": "Property Finder, Qatar Living, Property Oryx and your own website.", "screen": "screens/mk-portals.webp"},
+    {"layout": "feature", "eyebrow": "04 · Share & follow up", "headline": ["Share the link,", ["track the leads", "blue"]], "sub": "Send clients a clean listing link. Every enquiry lands in one inbox.", "screen": "screens/mk-p-share.webp"}
+  ],
+  "captions": {
+    "instagram": "How to publish one listing to every portal in Qatar 👇 (save this)\n\n✅ Add the property once: photos, price, details\n✅ Let AI write the title and description\n✅ Publish to Property Finder, Qatar Living, Property Oryx & your website\n✅ Share the listing link, and every enquiry lands in one inbox\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #propertyfinder #qatarliving #doha #dohaqatar #realestateagent #realestatebroker #proptech #crm",
+    "linkedin": "Same property. Three portals. Three slightly different prices.\n\nBuyers and tenants notice.\n\nWhen agents copy listings by hand into Property Finder, Qatar Living, Property Oryx and the agency website, small differences creep in: an old price here, a missing photo there, a listing still live after it's rented.\n\nA simple checklist before any listing goes live:\n• One source of truth: create the listing once, then publish from there\n• A clear title and description that answer location, size, price and availability\n• The right agent attached, so enquiries reach the person who knows the property\n• A weekly check of active listings against what's actually available\n\nHow OneLinker CRM helps:\n→ Publish one listing to Property Finder, Qatar Living, Property Oryx and your own website\n→ AI writes listing titles and descriptions from your details\n→ Property Finder leads go to the listing's agent, and every other lead lands in the same inbox\n→ Share a clean listing link with clients in one tap\n\nFree trial, no credit card: https://www.onelinker.ai\n\nHow does your team keep listings consistent across portals today?\n\n#RealEstateCRM #QatarRealEstate #PropertyFinder #RealEstateAgents #Doha"
+  }
+}
