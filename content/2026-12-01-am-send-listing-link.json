@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-am-send-listing-link",
+  "scenes": [
+    {"type": "hook", "headline": ["Client wants", ["listing details?", "blue"]], "sub": "Send a clean listing link in seconds.", "voice": "A client asks for property details on WhatsApp? Here's how to send a clean listing link in four quick steps."},
+    {"type": "feature", "step": "Open", "headline": ["Open your listings"], "screen": "screens/mk-m-properties.webp", "voice": "First, open the OneLinker app on your phone and go to your properties."},
+    {"type": "feature", "step": "Pick", "headline": ["Pick the property"], "screen": "screens/mk-combo-property.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "Tap the property your client is interested in, with its photos and details."},
+    {"type": "feature", "step": "Share", "headline": ["Share the link"], "screen": "screens/mk-p-share.webp", "voice": "Then tap Share, and send the listing link straight to your client."},
+    {"type": "feature", "step": "Follow up", "headline": ["Follow up fast"], "screen": "screens/mk-m-lead.webp", "voice": "When they reply, open the lead and call or WhatsApp them with one tap."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No credit card needed. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "Share Property Listings with Clients | Real Estate CRM Qatar #shorts",
+    "youtube": "How do real estate agents in Doha share property listings with clients quickly? With OneLinker CRM you open the mobile app, pick the property, share the listing link, and follow up with one-tap WhatsApp and call buttons. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #QatarRealEstate #Doha #RealEstateAgent #PropertyFinder #WhatsApp #PropTech",
+    "instagram": "Client asks for the property details on WhatsApp? Send a clean link instead 👇\n\nWith OneLinker CRM:\n✅ Open your listings from the mobile app\n✅ Pick the property with photos & details\n✅ Share the listing link in seconds\n✅ Follow up with one-tap WhatsApp & call\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #propertyfinder #realestateagent #lusail #thepearlqatar #qatarliving #proptech",
+    "linkedin": "How fast can your agents send a client the right listing?\n\nWith OneLinker CRM:\n• Open listings from the mobile app on iPhone or Android\n• Pick the property and share its listing link\n• Follow up with one-tap WhatsApp and call buttons\n\nBuilt for real estate agencies in Qatar. Start a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #RealEstateAgent"
+  }
+}
