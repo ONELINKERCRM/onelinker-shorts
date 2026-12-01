@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-01-pm-lead-follow-up",
+  "scenes": [
+    {"type": "hook", "headline": ["Agents forgetting", ["to follow up?", "blue"]], "sub": "Keep every lead moving in four steps.", "voice": "Agents forgetting to follow up on leads? Here's how to keep every lead moving, in four simple steps."},
+    {"type": "feature", "step": "Stage", "headline": ["Set the lead stage"], "screen": "screens/mk-combo-lead.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "First, open the lead and set its stage, so everyone knows exactly where it stands."},
+    {"type": "feature", "step": "Log", "headline": ["Log every activity"], "screen": "screens/mk-m-lead.webp", "voice": "Then log every call, message and viewing as an activity on the lead."},
+    {"type": "feature", "step": "Alerts", "headline": ["Stay on top of leads"], "screen": "screens/mk-m-leads.webp", "voice": "Notifications keep agents up to date on new leads, and from the mobile app they can call or WhatsApp with one tap."},
+    {"type": "feature", "step": "Track", "headline": ["Watch response time"], "screen": "screens/mk-combo-dashboard.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "And managers watch first response time and conversion rate on the dashboard."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No credit card needed. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "Real Estate Lead Follow-Up CRM in Qatar | OneLinker #shorts",
+    "youtube": "How do real estate agencies in Qatar make sure agents follow up on every lead? With OneLinker CRM you set lead stages, log calls and viewings as activities, keep agents updated with notifications and one-tap WhatsApp in the mobile app, and track first response time on the manager dashboard. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #QatarRealEstate #Doha #LeadManagement #RealEstateAgent #PropertyFinder #PropTech",
+    "instagram": "Leads going cold because nobody followed up? Fix it in 4 steps 👇\n\nWith OneLinker CRM:\n✅ Lead stages show where every lead stands\n✅ Log calls, messages & viewings as activities\n✅ Notifications + one-tap WhatsApp & call on mobile\n✅ Manager dashboard: first response time & conversion rate\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #propertyfinder #realestateagent #leadmanagement #lusail #thepearlqatar #proptech",
+    "linkedin": "Most lost real estate deals in Qatar aren't lost leads. They're missed follow-ups.\n\nWith OneLinker CRM:\n• Lead stages show where every lead stands\n• Calls, messages and viewings logged as activities\n• Notifications and one-tap WhatsApp in the mobile app\n• First response time and conversion rate on the manager dashboard\n\nStart a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #LeadManagement"
+  }
+}
