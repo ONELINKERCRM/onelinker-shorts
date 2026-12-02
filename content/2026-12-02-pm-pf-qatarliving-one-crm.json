@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-02-pm-pf-qatarliving-one-crm",
+  "scenes": [
+    {"type": "hook", "headline": ["Property Finder and Qatar Living", ["from one CRM?", "blue"]], "sub": "List once, publish everywhere.", "voice": "Want to post on Property Finder and Qatar Living from one CRM? Here's how, in four simple steps."},
+    {"type": "feature", "step": "Add", "headline": ["Add the listing"], "screen": "screens/mk-combo-add.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "First, add your listing once, with the photos, price and details."},
+    {"type": "feature", "step": "AI", "headline": ["Write with AI"], "screen": "screens/mk-p-ai.webp", "voice": "Click Write with AI, and it writes the title and description for you."},
+    {"type": "feature", "step": "Publish", "headline": ["Publish everywhere"], "screen": "screens/mk-p-publish.webp", "voice": "Then publish it to Property Finder, Qatar Living, Property Oryx and your own website."},
+    {"type": "feature", "step": "Leads", "headline": ["Leads in one inbox"], "screen": "screens/mk-combo-leads.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "Every portal lead lands in one inbox, and Property Finder leads go straight to the listing's agent."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No credit card needed. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "Property Finder & Qatar Living CRM | Real Estate CRM Qatar #shorts",
+    "youtube": "How do real estate agencies in Qatar publish one listing to Property Finder, Qatar Living and Property Oryx without retyping it? With OneLinker CRM you add the listing once, let AI write the title and description, publish to every portal and your own website, and get every portal lead in one inbox. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #QatarRealEstate #PropertyFinder #QatarLiving #Doha #RealEstateAgent #PropTech",
+    "instagram": "Posting the same listing on every portal, one by one? 😩 Do it once 👇\n\nWith OneLinker CRM:\n✅ Add your listing once\n✅ AI writes the title & description\n✅ Publish to Property Finder, Qatar Living, Property Oryx & your website\n✅ Every portal lead in one inbox\n✅ Property Finder leads go to the listing's agent\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #propertyfinder #qatarliving #doha #dohaqatar #realestateagent #lusail #thepearlqatar #proptech",
+    "linkedin": "Retyping the same listing on every portal costs agents hours each week.\n\nWith OneLinker CRM:\n• Add a listing once, and AI writes the title and description\n• Publish to Property Finder, Qatar Living, Property Oryx and your own website\n• Every portal lead arrives in one inbox\n• Property Finder leads go straight to the listing's agent\n\nBuilt for agencies in Qatar. Start a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #PropertyFinder"
+  }
+}
