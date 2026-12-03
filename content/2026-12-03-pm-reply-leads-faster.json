@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-pm-reply-leads-faster",
+  "scenes": [
+    {"type": "hook", "headline": ["New leads waiting", ["hours for a reply?", "blue"]], "sub": "Reply faster, in four simple steps.", "voice": "Are new leads waiting hours for a reply? Here's how to answer them faster, in four simple steps."},
+    {"type": "feature", "step": "Inbox", "headline": ["One lead inbox"], "screen": "screens/mk-combo-leads.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "First, every lead from Property Finder, Qatar Living, Meta lead forms and your website lands in one inbox."},
+    {"type": "feature", "step": "Assign", "headline": ["Assign automatically"], "screen": "screens/mk-assignment.webp", "voice": "Set assignment rules, so each new lead goes straight to the right agent."},
+    {"type": "feature", "step": "Reply", "headline": ["Reply on WhatsApp"], "screen": "screens/mk-m-lead.webp", "voice": "The agent gets a notification, opens the lead on the mobile app, and replies on WhatsApp with one tap."},
+    {"type": "feature", "step": "Track", "headline": ["Track response time"], "screen": "screens/mk-combo-dashboard.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "And managers see first response time and unassigned leads on the dashboard."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No credit card needed. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "Reply to Property Leads Faster | Real Estate CRM Qatar #shorts",
+    "youtube": "How can real estate agents in Doha and Qatar reply to new leads faster? With OneLinker CRM every lead from Property Finder, Qatar Living, Meta lead forms and your website lands in one inbox, assignment rules send it to the right agent, agents reply on WhatsApp with one tap from the mobile app, and managers track first response time on the dashboard. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #QatarRealEstate #Doha #LeadManagement #PropertyFinder #RealEstateAgent #PropTech",
+    "instagram": "New leads waiting hours for a reply? ⏳ Here's how to answer faster 👇\n\nWith OneLinker CRM:\n✅ Every lead in one inbox: Property Finder, Qatar Living, Meta lead forms & website\n✅ Assignment rules send each lead to the right agent\n✅ Agents get notified on the mobile app\n✅ Reply on WhatsApp with one tap\n✅ Managers track first response time on the dashboard\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #propertyfinder #qatarliving #realestateagent #lusail #thepearlqatar #proptech",
+    "linkedin": "In real estate, the first agency to reply often gets the viewing.\n\nWith OneLinker CRM:\n• Every lead from the portals, Meta lead forms and the website in one inbox\n• Assignment rules route each new lead to the right agent\n• Agents get notified and reply on WhatsApp with one tap from the mobile app\n• Managers track first response time and unassigned leads on the dashboard\n\nBuilt for agencies in Qatar. Start a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #LeadManagement"
+  }
+}
