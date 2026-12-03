@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-03-am-crm-app-doha",
+  "scenes": [
+    {"type": "hook", "headline": ["Real estate CRM app", ["for agents in Doha?", "blue"]], "sub": "Your whole CRM, on your phone.", "voice": "Looking for a real estate CRM app for agents in Doha? Here's how OneLinker works on your phone, in four simple steps."},
+    {"type": "feature", "step": "Install", "headline": ["Install the app"], "screen": "screens/mk-combo-dashboard.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "First, install the OneLinker app on your iPhone or Android phone."},
+    {"type": "feature", "step": "Leads", "headline": ["Open your leads"], "screen": "screens/mk-m-leads.webp", "voice": "Every new lead shows up in one inbox, from the portals, Meta lead forms and your website."},
+    {"type": "feature", "step": "Reply", "headline": ["Call or WhatsApp"], "screen": "screens/mk-m-lead.webp", "voice": "Open a lead, and call or WhatsApp the client with one tap."},
+    {"type": "feature", "step": "List", "headline": ["Add and share listings"], "screen": "screens/mk-m-add.webp", "voice": "You can even add a property from your phone, and share the listing link with your client."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No credit card needed. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "Real Estate CRM App for Agents in Doha | CRM Qatar #shorts",
+    "youtube": "Looking for a real estate CRM app for agents in Doha and Qatar? OneLinker CRM installs on iPhone and Android, puts every lead from Property Finder, Qatar Living, Meta lead forms and your website in one inbox, and lets agents call or WhatsApp clients with one tap, add properties and share listing links from their phone. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #CRMApp #QatarRealEstate #Doha #RealEstateAgent #PropertyFinder #PropTech",
+    "instagram": "Need a real estate CRM app for agents in Doha? 📱 Here's how it works 👇\n\nWith OneLinker CRM:\n✅ Install on iPhone or Android\n✅ Every lead in one inbox: portals, Meta lead forms & website\n✅ Call or WhatsApp clients with one tap\n✅ Add properties from your phone\n✅ Share listing links with clients\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #propertyfinder #realestateagent #crmapp #lusail #thepearlqatar #proptech",
+    "linkedin": "Real estate agents in Qatar spend most of their day away from a desk. Their CRM should go with them.\n\nWith the OneLinker CRM mobile app:\n• Installs on iPhone and Android\n• Every lead from the portals, Meta lead forms and the website in one inbox\n• One-tap call and WhatsApp buttons\n• Add properties and share listing links from the phone\n\nStart a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #MobileApp"
+  }
+}
