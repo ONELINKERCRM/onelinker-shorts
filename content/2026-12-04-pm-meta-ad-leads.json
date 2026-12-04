@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-pm-meta-ad-leads",
+  "scenes": [
+    {"type": "hook", "headline": ["Running property ads?", ["Where do leads go?", "blue"]], "sub": "Never lose an ad lead, in four steps.", "voice": "Running Facebook or Instagram ads for your properties? Here's how to make sure no ad lead gets lost, in four steps."},
+    {"type": "feature", "step": "Connect", "headline": ["Ad leads in one inbox"], "screen": "screens/mk-combo-leads.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "First, connect your Meta lead forms, and every Facebook and Instagram ad lead lands in one inbox."},
+    {"type": "feature", "step": "Assign", "headline": ["Assign automatically"], "screen": "screens/mk-assignment.webp", "voice": "Assignment rules send each new lead to the right agent, automatically."},
+    {"type": "feature", "step": "Follow up", "headline": ["Call or WhatsApp"], "screen": "screens/mk-m-lead.webp", "voice": "The agent opens the lead on the mobile app, and calls or WhatsApps with one tap."},
+    {"type": "feature", "step": "Track", "headline": ["Track every stage"], "screen": "screens/mk-combo-lead.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "Then move the lead through your stages, and log every activity along the way."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No credit card needed. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "Facebook Lead Ads to Real Estate CRM | CRM Qatar #shorts",
+    "youtube": "Running Facebook and Instagram ads for properties in Doha and Qatar? With OneLinker CRM, Meta lead form leads land in one inbox with your portal leads, assignment rules send each lead to the right agent, agents call or WhatsApp with one tap from the mobile app, and every stage and activity is tracked. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #FacebookLeadAds #QatarRealEstate #Doha #LeadManagement #RealEstateAgent #PropTech",
+    "instagram": "Running property ads but losing the leads? 📉 Here's the fix 👇\n\nWith OneLinker CRM:\n✅ Meta lead form leads from Facebook & Instagram in one inbox\n✅ Assignment rules send each lead to the right agent\n✅ Call or WhatsApp with one tap from the mobile app\n✅ Lead stages and activities for every follow-up\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #facebookads #leadgeneration #propertyfinder #realestateagent #lusail #proptech",
+    "linkedin": "Paying for Meta ads only works if every lead gets a fast follow-up.\n\nWith OneLinker CRM:\n• Facebook and Instagram lead form leads land in one inbox with portal leads\n• Assignment rules route each lead to the right agent\n• Agents call or WhatsApp with one tap from the mobile app\n• Lead stages and activities keep every follow-up tracked\n\nBuilt for agencies in Qatar. Start a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #LeadGeneration"
+  }
+}
