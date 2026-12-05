@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-05-ig-crm-myths",
+  "kind": "post",
+  "slides": [
+    {"layout": "cover", "eyebrow": "Real estate CRM · Qatar", "headline": ["CRM myths", "agencies still", ["believe.", "blue"]], "sub": "4 myths about real estate CRMs, busted.", "screen": "screens/mk-combo-dashboard.webp"},
+    {"layout": "feature", "eyebrow": "Myth 1 · Agents won't use it", "headline": ["Fact: built for", ["agents' phones.", "blue"]], "sub": "iPhone and Android app with WhatsApp and call buttons on every lead.", "screen": "screens/mk-m-leads.webp"},
+    {"layout": "feature", "eyebrow": "Myth 2 · Every portal means retyping", "headline": ["Fact: publish", ["once, everywhere.", "blue"]], "sub": "One listing goes to Property Finder, Qatar Living, Property Oryx and your website.", "screen": "screens/mk-portals.webp"},
+    {"layout": "feature", "eyebrow": "Myth 3 · It's just a contact list", "headline": ["Fact: it runs", ["your pipeline.", "blue"]], "sub": "Assignment rules, lead stages, activities and notifications.", "screen": "screens/mk-assignment.webp"},
+    {"layout": "feature", "eyebrow": "Myth 4 · Listings take hours", "headline": ["Fact: AI writes", ["the first draft.", "blue"]], "sub": "AI writes listing titles and descriptions for you to review.", "screen": "screens/mk-p-ai.webp"}
+  ],
+  "captions": {
+    "instagram": "Still running your agency without a CRM? 🤔 Swipe for 4 myths we hear from agencies in Qatar 👉\n\n✅ \"Agents won't use it\" → the mobile app has WhatsApp and call buttons on every lead\n✅ \"Every portal means retyping\" → publish once to Property Finder, Qatar Living, Property Oryx & your website\n✅ \"It's just a contact list\" → assignment rules, lead stages and activities run your pipeline\n✅ \"Listings take hours\" → AI writes the title and description\n\nFree trial, no credit card.\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #propertyfinder #qatarliving #realestateagent #realestatebroker #proptech #crm",
+    "linkedin": "\"Our agents won't use a CRM.\"\n\nWe hear this from agency owners in Qatar more than any other objection.\n\nUsually the real problem isn't the agents. It's a system that lives on a desktop while agents live on WhatsApp and the road.\n\nA quick check before you roll out (or replace) a CRM:\n\n• Can agents open a lead on their phone and call or WhatsApp with one tap?\n• Does a new lead reach the right agent automatically, with a notification?\n• Does publishing a listing save time, or add one more place to type it?\n• Can managers see stages and activities without chasing updates?\n\nIf the answer to any of these is no, adoption will stay low, whatever the training.\n\nOneLinker CRM, the real estate CRM built for agencies in Qatar, was designed around those four: an installable iPhone and Android app with WhatsApp and call buttons, assignment rules and notifications, one-click publishing to Property Finder, Qatar Living, Property Oryx and your website, and lead stages and activities for managers.\n\nFree trial, no credit card:\nhttps://www.onelinker.ai\n\n#RealEstateCRM #QatarRealEstate #RealEstateAgents #Doha #PropTech"
+  }
+}
