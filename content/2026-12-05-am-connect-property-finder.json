@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-05-am-connect-property-finder",
+  "scenes": [
+    {"type": "hook", "headline": ["Property Finder", ["and your CRM?", "blue"]], "sub": "Connect them in four steps.", "voice": "Want Property Finder and your CRM working together? Here's how to connect them, in four simple steps."},
+    {"type": "feature", "step": "Connect", "headline": ["Connect your portals"], "screen": "screens/mk-portals.webp", "voice": "First, open Portals, and connect Property Finder, Qatar Living and Property Oryx to OneLinker."},
+    {"type": "feature", "step": "Publish", "headline": ["Publish once"], "screen": "screens/mk-p-publish.webp", "voice": "Then publish a listing once, and it goes to every portal and your own website."},
+    {"type": "feature", "step": "Leads", "headline": ["Leads to the right agent"], "screen": "screens/mk-combo-leads.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "Property Finder leads land in your inbox, and go straight to the listing's agent."},
+    {"type": "feature", "step": "Reply", "headline": ["Reply from your phone"], "screen": "screens/mk-m-lead.webp", "voice": "The agent opens the lead on the mobile app, and calls or WhatsApps with one tap."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No credit card needed. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "Connect Property Finder to Your CRM | CRM Qatar #shorts",
+    "youtube": "How do real estate agencies in Doha and Qatar connect Property Finder to a CRM? With OneLinker CRM you connect Property Finder, Qatar Living and Property Oryx, publish each listing once to every portal and your website, and Property Finder leads go straight to the listing's agent, who can call or WhatsApp from the mobile app. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #PropertyFinder #QatarRealEstate #Doha #QatarLiving #RealEstateAgent #PropTech",
+    "instagram": "Property Finder and your CRM, finally connected 🔗 Here's how 👇\n\nWith OneLinker CRM:\n✅ Connect Property Finder, Qatar Living & Property Oryx\n✅ Publish each listing once, to every portal & your website\n✅ Property Finder leads go straight to the listing's agent\n✅ Call or WhatsApp with one tap from the mobile app\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #propertyfinder #qatarliving #realestateagent #lusail #thepearlqatar #proptech",
+    "linkedin": "Property Finder works best when it's connected to the rest of your agency's workflow.\n\nWith OneLinker CRM:\n• Connect Property Finder, Qatar Living and Property Oryx\n• Publish each listing once to every portal and your website\n• Property Finder leads go straight to the listing's agent\n• Agents call or WhatsApp from the mobile app\n\nBuilt for agencies in Qatar. Start a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #PropertyFinder"
+  }
+}
