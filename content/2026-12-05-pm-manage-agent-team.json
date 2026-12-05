@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-05-pm-manage-agent-team",
+  "scenes": [
+    {"type": "hook", "headline": ["Managing a team", ["of agents?", "blue"]], "sub": "Keep everyone on track, in four steps.", "voice": "Managing a team of agents in Doha? Here's how to keep everyone on track, in four simple steps."},
+    {"type": "feature", "step": "Roles", "headline": ["Roles for every agent"], "screen": "screens/mk-p-roles.webp", "voice": "First, add your agents, and give each one a role. Admin, Manager or Agent."},
+    {"type": "feature", "step": "Teams", "headline": ["Teams with managers"], "screen": "screens/mk-assignment.webp", "voice": "Group agents into teams with their own manager, and set rules to assign new leads."},
+    {"type": "feature", "step": "Dashboard", "headline": ["Watch the dashboard"], "screen": "screens/mk-combo-dashboard.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "Your dashboard shows new leads, conversion rate, first response time and viewings."},
+    {"type": "feature", "step": "Ask AI", "headline": ["Just Ask AI"], "screen": "screens/mk-p-ask-ai.webp", "voice": "Need a quick answer? Click Ask AI, and ask it in plain words."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No credit card needed. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "Real Estate CRM for Agency Managers in Qatar #shorts",
+    "youtube": "How do real estate agency managers in Doha and Qatar keep a team of agents on track? With OneLinker CRM you give every agent a role (Admin, Manager or Agent), group agents into teams with their own managers, assign new leads with rules, and watch new leads, conversion rate and first response time on the manager dashboard, with Ask AI built in. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #QatarRealEstate #Doha #RealEstateAgency #TeamManagement #RealEstateAgent #PropTech",
+    "instagram": "Managing a team of agents? 👥 Keep everyone on track 👇\n\nWith OneLinker CRM:\n✅ Roles for every agent: Admin, Manager or Agent\n✅ Teams with their own managers\n✅ Rules to assign new leads\n✅ Dashboard: new leads, conversion rate, first response time, viewings\n✅ Ask AI built in\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #propertyfinder #realestateagent #realestatebroker #lusail #thepearlqatar #proptech",
+    "linkedin": "A growing agency needs more than a group chat to manage its agents.\n\nWith OneLinker CRM:\n• Role-based access: Admin, Manager and Agent, with adjustable permissions\n• Teams with their own managers\n• Assignment rules for new leads\n• A manager dashboard with new leads, conversion rate, first response time and viewings\n\nBuilt for agencies in Qatar. Start a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #Leadership"
+  }
+}
