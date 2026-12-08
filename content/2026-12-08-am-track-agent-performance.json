@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-08-am-track-agent-performance",
+  "scenes": [
+    {"type": "hook", "headline": ["How are your", ["agents performing?", "blue"]], "sub": "See it in one dashboard, in four steps.", "voice": "Do you know how your agents are really performing this week? Here's how to see it, in four simple steps."},
+    {"type": "feature", "step": "Dashboard", "headline": ["Open the dashboard"], "screen": "screens/mk-combo-dashboard.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "First, open the manager dashboard, and see new leads, conversion rate and first response time."},
+    {"type": "feature", "step": "Assign", "headline": ["Clear unassigned leads"], "screen": "screens/mk-assignment.webp", "crop": [0.2, 0.1, 0.78, 0.7], "voice": "Spot unassigned leads, and set assignment rules, so every new lead reaches an agent."},
+    {"type": "feature", "step": "Teams", "headline": ["Give teams a manager"], "screen": "screens/mk-p-roles.webp", "voice": "Group agents into teams, each with its own manager and role-based access."},
+    {"type": "feature", "step": "Reply", "headline": ["Agents reply fast"], "screen": "screens/mk-m-lead.webp", "voice": "Your agents reply from the mobile app, with WhatsApp and call buttons in one tap."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No credit card needed. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "Track Agent Performance | Real Estate CRM Qatar #shorts",
+    "youtube": "How do real estate managers in Doha track agent performance? OneLinker CRM gives you a manager dashboard with new leads, conversion rate, first response time and unassigned leads, plus assignment rules, teams with their own managers, and a mobile app with WhatsApp and call buttons. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #QatarRealEstate #Doha #RealEstateAgent #SalesManager #PropTech #PropertyFinder",
+    "instagram": "How are your agents really performing? 📊 See it in four steps 👇\n\nWith OneLinker CRM:\n✅ Manager dashboard: new leads, conversion rate, first response time\n✅ Spot unassigned leads instantly\n✅ Assignment rules send each lead to an agent\n✅ Teams with their own managers and role-based access\n✅ Agents reply by WhatsApp or call from the mobile app\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #propertyfinder #realestateagent #realestatebroker #salesmanager #lusail #proptech",
+    "linkedin": "You can't improve what you can't see.\n\nWith OneLinker CRM, real estate managers get:\n• A dashboard with new leads, conversion rate and first response time\n• Unassigned leads flagged, with assignment rules to route them\n• Teams with their own managers and role-based access\n• Agents replying by WhatsApp or call from the mobile app\n\nBuilt for agencies in Qatar. Start a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #SalesManagement"
+  }
+}
