@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-08-pm-best-crm-qatar-guide",
+  "scenes": [
+    {"type": "hook", "headline": ["Best real estate", ["CRM in Qatar?", "blue"]], "sub": "Here's what to look for, in four steps.", "voice": "Looking for the best real estate CRM in Qatar? Here's what it should do for you, in four simple steps."},
+    {"type": "feature", "step": "AI", "headline": ["Write with AI"], "screen": "screens/mk-p-ai.webp", "voice": "First, add a listing, click Write with AI, and it writes the title and description for you."},
+    {"type": "feature", "step": "Publish", "headline": ["Publish everywhere"], "screen": "screens/mk-p-publish.webp", "voice": "Next, publish it to Property Finder, Qatar Living, Property Oryx and your own website, in one go."},
+    {"type": "feature", "step": "Leads", "headline": ["Every lead, one inbox"], "screen": "screens/mk-combo-leads.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "Then, every lead from the portals, Meta forms and your website lands in one inbox."},
+    {"type": "feature", "step": "Share", "headline": ["Share the listing"], "screen": "screens/mk-p-share.webp", "voice": "Finally, send the client a listing link, straight from the app."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No credit card needed. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "Best Real Estate CRM in Qatar? 4 Things It Must Do #shorts",
+    "youtube": "Looking for the best real estate CRM in Qatar? OneLinker CRM writes listing titles and descriptions with AI, publishes to Property Finder, Qatar Living, Property Oryx and your website, and puts every lead in one inbox for agencies in Doha and Lusail. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #QatarRealEstate #Doha #PropertyFinder #RealEstateAgent #PropTech #Lusail",
+    "instagram": "Looking for the best real estate CRM in Qatar? 🇶🇦 Here's what it must do 👇\n\nWith OneLinker CRM:\n✅ AI writes your listing titles and descriptions\n✅ Publish to Property Finder, Qatar Living, Property Oryx and your website\n✅ Every lead from portals, Meta forms and your website in one inbox\n✅ Share listing links with clients in seconds\n✅ Mobile app with WhatsApp and call buttons\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #propertyfinder #qatarliving #realestateagent #realestatebroker #lusail #proptech",
+    "linkedin": "Choosing a real estate CRM in Qatar? Here's what it should do.\n\n• Write listing titles and descriptions with AI\n• Publish once to Property Finder, Qatar Living, Property Oryx and your website\n• Bring every lead from portals, Meta forms and your website into one inbox\n• Let agents share listing links with clients in seconds\n\nOneLinker CRM is built for agencies in Qatar. Start a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #RealEstateCRM"
+  }
+}
