@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-09-ig-qualify-lead",
+  "kind": "post",
+  "slides": [
+    {"layout": "cover", "eyebrow": "Real estate CRM · Qatar", "headline": ["5 questions to", "qualify a", ["property lead.", "blue"]], "sub": "Ask them on the first call, then log the answers in your CRM.", "screen": "screens/mk-combo-leads.webp"},
+    {"layout": "feature", "eyebrow": "1 · Rent or buy", "headline": ["Renting or", ["buying?", "blue"]], "sub": "It decides which listings, which agent and which next step.", "screen": "screens/mk-m-leads.webp"},
+    {"layout": "feature", "eyebrow": "2 · Budget", "headline": ["What's the", ["budget?", "blue"]], "sub": "Monthly rent or purchase price, and how they plan to pay.", "screen": "screens/mk-m-lead.webp"},
+    {"layout": "feature", "eyebrow": "3 · Area & size", "headline": ["Which area,", ["how many rooms?", "blue"]], "sub": "Lusail, The Pearl, West Bay or elsewhere, and the size they need.", "screen": "screens/mk-combo-properties.webp"},
+    {"layout": "feature", "eyebrow": "4 · Timing", "headline": ["When do they", ["need to move?", "blue"]], "sub": "The move-in date tells you how urgent the lead really is.", "screen": "screens/mk-assignment.webp"},
+    {"layout": "feature", "eyebrow": "5 · Next step", "headline": ["What's the", ["next step?", "blue"]], "sub": "Book the viewing before you hang up. Managers see viewings on the dashboard.", "screen": "screens/mk-combo-dashboard.webp"}
+  ],
+  "captions": {
+    "instagram": "Not every lead is ready for a viewing. 🔍 Swipe for 5 questions to ask on the first call 👉\n\n✅ Renting or buying?\n✅ Budget, area and number of bedrooms\n✅ Move-in date and the next step\n✅ Log every answer as an activity on the lead, so the whole team sees it\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #realestateagent #realestatebroker #lusail #thepearlqatar #proptech #crm",
+    "linkedin": "Most agents ask good questions on the first call.\nVery few write the answers down.\n\nGood qualification is only half the job. The other half is recording it, so anyone on the team can pick up the lead and know exactly where it stands.\n\nA simple routine for every new enquiry:\n\n• Call or WhatsApp the lead fast, straight from the mobile app (iPhone and Android)\n• Log the answers (rent or buy, budget, area, move-in date) as an activity on the lead\n• Move the lead to the right stage, so hot and cold leads are clear at a glance\n• Book the next step before you hang up, and let notifications keep the agent on track\n\nWith OneLinker CRM, leads from Property Finder, Qatar Living, Property Oryx, Meta lead forms, Google Ads and your website land in one inbox, and assignment rules give each one an owner. Managers follow first response time, viewings and conversion rate on one dashboard.\n\nBuilt for real estate agencies in Qatar. Free trial, no credit card:\nhttps://www.onelinker.ai\n\n#RealEstateCRM #QatarRealEstate #Doha #LeadManagement #PropTech"
+  }
+}
