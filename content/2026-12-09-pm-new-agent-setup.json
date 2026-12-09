@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-pm-new-agent-setup",
+  "scenes": [
+    {"type": "hook", "headline": ["Hiring a", ["new agent?", "blue"]], "sub": "Get them working in four steps.", "voice": "Hiring a new agent for your agency in Doha? Here's how to get them working in OneLinker, in four simple steps."},
+    {"type": "feature", "step": "Add", "headline": ["Add with a role"], "screen": "screens/mk-p-roles.webp", "voice": "First, add the agent as a user, pick the Agent role, and put them in a team with its own manager."},
+    {"type": "feature", "step": "Leads", "headline": ["Send them leads"], "screen": "screens/mk-assignment.webp", "crop": [0.2, 0.1, 0.78, 0.7], "voice": "Next, add them to your assignment rules, so new leads start reaching them automatically."},
+    {"type": "feature", "step": "App", "headline": ["Work from the app"], "screen": "screens/mk-m-leads.webp", "voice": "They install the mobile app on iPhone or Android, and reply to leads with WhatsApp or call."},
+    {"type": "feature", "step": "Track", "headline": ["Track their numbers"], "screen": "screens/mk-combo-dashboard.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "Then, on the manager dashboard, you watch their first response time and conversion rate."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No credit card needed. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "Onboard a New Agent | Real Estate CRM Qatar #shorts",
+    "youtube": "Hiring a new real estate agent in Doha? With OneLinker CRM you add them with the Agent role, put them in a team with its own manager, route leads to them with assignment rules, and track first response time and conversion rate on the manager dashboard. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #QatarRealEstate #Doha #RealEstateAgent #RealEstateBroker #PropTech #Lusail",
+    "instagram": "Hiring a new agent? 🧑‍💼 Get them working in four steps 👇\n\nWith OneLinker CRM:\n✅ Add agents with Admin, Manager or Agent roles\n✅ Teams with their own managers and role-based access\n✅ Assignment rules send new leads to them automatically\n✅ Mobile app with WhatsApp and call buttons\n✅ Manager dashboard: first response time and conversion rate\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #propertyfinder #realestateagent #realestatebroker #lusail #thepearlqatar #proptech",
+    "linkedin": "A new agent's first week shouldn't be spent waiting for leads.\n\nWith OneLinker CRM, onboarding takes four steps:\n• Add them with the Agent role and adjustable permissions\n• Place them in a team with its own manager\n• Add them to assignment rules so leads reach them automatically\n• Track first response time and conversion rate on the manager dashboard\n\nBuilt for agencies in Qatar. Start a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #RealEstateCRM"
+  }
+}
