@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-am-lead-at-viewing",
+  "scenes": [
+    {"type": "hook", "headline": ["New lead while", ["you're at a viewing?", "blue"]], "sub": "Handle it from your phone, in four steps.", "voice": "A new lead comes in while you're at a viewing? Here's how to handle it from your phone, in four simple steps."},
+    {"type": "feature", "step": "Install", "headline": ["Install the app"], "screen": "screens/mk-combo-dashboard.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "First, install the OneLinker mobile app on your iPhone or Android."},
+    {"type": "feature", "step": "Notify", "headline": ["Get notified"], "screen": "screens/mk-m-leads.webp", "voice": "When a new lead comes in, assignment rules send it to you, and you get a notification."},
+    {"type": "feature", "step": "Reply", "headline": ["Tap WhatsApp or call"], "screen": "screens/mk-m-lead.webp", "voice": "Open the lead, and tap WhatsApp or call, right there."},
+    {"type": "feature", "step": "Log", "headline": ["Log the activity"], "screen": "screens/mk-combo-lead.webp", "crop": [0.18, 0.05, 1.0, 1.0], "voice": "Then log the call as an activity, and move the lead to its next stage."},
+    {"type": "cta", "lines": ["Every listing.", "Every lead."], "button": "Start free trial", "voice": "No credit card needed. Start your free trial at onelinker dot A I."}
+  ],
+  "captions": {
+    "youtube_title": "Real Estate CRM App for Agents in Doha #shorts",
+    "youtube": "Busy real estate agents in Doha can handle new leads from their phone with the OneLinker CRM mobile app for iPhone and Android. Assignment rules send each lead to the right agent, notifications tell you it arrived, and you can WhatsApp or call in one tap, then log the activity and lead stage. Start your free trial, no credit card: https://www.onelinker.ai\n\n#RealEstateCRM #QatarRealEstate #Doha #RealEstateAgent #CRMApp #PropertyFinder #PropTech",
+    "instagram": "New lead while you're at a viewing? 📲 Handle it from your phone 👇\n\nWith OneLinker CRM:\n✅ Mobile app for iPhone and Android\n✅ Assignment rules send each new lead to the right agent\n✅ Notifications when a lead arrives\n✅ WhatsApp or call the lead in one tap\n✅ Log activities and move lead stages on the go\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #propertyfinder #realestateagent #realestatebroker #lusail #crmapp #proptech",
+    "linkedin": "Your agents aren't at their desks. Their CRM shouldn't be either.\n\nWith the OneLinker CRM mobile app:\n• Assignment rules route each new lead to the right agent\n• Notifications as soon as a lead arrives\n• WhatsApp and call buttons on every lead\n• Activities and lead stages updated on the go\n\nBuilt for agencies in Qatar. Start a free trial: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #RealEstateCRM"
+  }
+}
