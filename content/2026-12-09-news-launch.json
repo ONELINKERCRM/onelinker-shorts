@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-09-news-launch",
+  "kind": "post",
+  "slides": [
+    {"layout": "news_cover", "photo": "https://elevenlabsusercontent.com/database/workspace/47e0c64879e04abeac55b87a950d571e/content_generation/FaWggNVQkXUMPkdTlE9d/NXjzrZ5zURhNaeAHKn31/content.png?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_image_seedream-5-pro_Photorealistic%20_2026-12-09T16%3A48%3A11.png%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_image_seedream-5-pro_Photorealistic%2520_2026-12-09T16%253A48%253A11.png&Expires=1796842800&KeyName=assets-cdn-key-1&Signature=tJIP3ixAKx-HYLZ98XmmXBOx2A8=", "focus": [0.5, 0.0], "screen": "screens/mk-combo-dashboard.webp", "screen_box": [80, 80, 860, 520], "badge": "New launch", "tab": "Breaking news", "headline": ["New: the real estate CRM", ["built for Qatar agencies", "blue"]], "ticker_tag": "Qatar", "ticker": ["Property Finder", "Qatar Living", "Property Oryx", "AI listings"]},
+    {"layout": "news_story", "tag": "Listings", "headline": ["One listing.", ["Every portal.", "blue"]], "sub": "Publish to Property Finder, Qatar Living, Property Oryx and your own website in one go.", "screen": "screens/mk-p-publish.webp"},
+    {"layout": "news_story", "tag": "AI", "headline": ["AI writes", ["your listings", "blue"]], "sub": "Click Write with AI, and it writes the title and description for you.", "screen": "screens/mk-p-ai.webp"},
+    {"layout": "news_story", "tag": "Leads", "headline": ["Every lead,", ["one inbox", "blue"]], "sub": "Meta lead forms, Instagram, Facebook, Google Ads, your website and the portals, all in one place.", "screen": "screens/mk-combo-leads.webp", "crop": [0.18, 0.05, 1.0, 1.0]},
+    {"layout": "news_story", "tag": "Mobile", "headline": ["Reply from", ["your phone", "blue"]], "sub": "The mobile app for iPhone and Android puts WhatsApp and call buttons on every lead.", "screen": "screens/mk-m-lead.webp"},
+    {"layout": "news_cta", "headline": ["Every listing.", ["Every lead.", "blue"]], "button": "Start free trial"}
+  ],
+  "captions": {
+    "instagram": "🚨 New for Qatar real estate agencies 🇶🇦 Swipe for the full story 👉\n\nOneLinker CRM:\n✅ Publish one listing to Property Finder, Qatar Living, Property Oryx and your website\n✅ AI writes your listing titles and descriptions\n✅ Every lead from Meta, Instagram, Google Ads and the portals in one inbox\n✅ Mobile app with WhatsApp and call buttons\n✅ Free trial, no credit card\n\nStart free at onelinker.ai (link in bio)\n\n#realestatecrm #qatarrealestate #doha #dohaqatar #propertyfinder #qatarliving #realestateagent #realestatebroker #lusail #proptech",
+    "linkedin": "New for real estate agencies in Qatar: OneLinker CRM.\n\n• Publish one listing to Property Finder, Qatar Living, Property Oryx and your website\n• AI writes listing titles and descriptions\n• Every lead from Meta, Google Ads, your website and the portals in one inbox\n• Mobile app with WhatsApp and call buttons for every agent\n\nStart a free trial, no credit card: https://www.onelinker.ai\n\n#RealEstate #Qatar #PropTech #CRM #RealEstateCRM"
+  }
+}
