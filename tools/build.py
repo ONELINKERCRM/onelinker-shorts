@@ -386,8 +386,158 @@ def build(path):
 # ---------- image posts (Instagram grid / LinkedIn), 1080x1350 ----------
 PW, PH = 1080, 1350
 
+# ---------- news-style carousel slides (layout: news_cover / news_story / news_cta), 1080x1350 ----------
+RED = (200, 22, 29); DARK = (8, 22, 56); INK = (10, 18, 51)
+
+def news_font(s):
+    p = os.path.join(CACHE, 'BebasNeue-Regular.ttf')
+    if not os.path.exists(p):
+        r = requests.get('https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf', timeout=60); r.raise_for_status()
+        open(p, 'wb').write(r.content)
+    k = ('news', s)
+    if k not in _fc: _fc[k] = ImageFont.truetype(p, s)
+    return _fc[k]
+
+def news_photo(src):
+    """Photo from a public URL (e.g. a freshly generated image) or a repo path."""
+    if os.path.exists(src): return Image.open(src).convert('RGB')
+    if src.startswith('http'):
+        r = requests.get(src, timeout=90); r.raise_for_status(); return Image.open(io.BytesIO(r.content)).convert('RGB')
+    return site_img(src).convert('RGB')
+
+def cover_fill(img, w, h, focus=(0.5, 0.5)):
+    s = max(w / img.width, h / img.height); img = img.resize((int(img.width * s) + 1, int(img.height * s) + 1), Image.LANCZOS)
+    x = int((img.width - w) * focus[0]); y = int((img.height - h) * focus[1])
+    return img.crop((x, y, x + w, y + h))
+
+def news_bg():
+    arr = np.zeros((PH, PW, 3), np.float32)
+    yy = np.linspace(0, 1, PH)[:, None]; xx = np.linspace(0, 1, PW)[None, :]
+    for c, (a, b) in enumerate([(11, 5), (29, 13), (79, 36)]): arr[..., c] = a + (b - a) * yy
+    glow = np.exp(-(((xx - 0.5) / 0.45) ** 2 + ((yy - 0.38) / 0.3) ** 2))
+    for c, v in enumerate((29, 79, 208)): arr[..., c] += glow * v * 0.55
+    return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8)).convert('RGBA')
+
+def news_top(im, d, logo, sl, idx, total):
+    badge = sl.get('badge')
+    if badge:
+        f = news_font(44); tw = int(f.getlength(badge.upper()))
+        d.rounded_rectangle([48, 48, 48 + tw + 74, 112], 8, fill=(224, 38, 43))
+        d.ellipse([66, 72, 82, 88], fill=(255, 255, 255)); d.text((96, 81), badge.upper(), font=f, fill=(255, 255, 255), anchor='lm')
+    disc = Image.new('RGBA', (62, 62), (0, 0, 0, 0)); ImageDraw.Draw(disc).ellipse([0, 0, 61, 61], fill=(255, 255, 255))
+    lg = fit(logo, 46, 46); disc.alpha_composite(lg, ((62 - lg.width) // 2, (62 - lg.height) // 2))
+    f = F('xb', 38); tw = f.getlength('OneLinker CRM'); x = PW - 48 - int(tw)
+    im.alpha_composite(disc, (x - 76, 49)); d.text((x, 80), 'OneLinker', font=f, fill=(255, 255, 255), anchor='lm')
+    d.text((x + f.getlength('OneLinker '), 80), 'CRM', font=f, fill=(143, 179, 255), anchor='lm')
+    if total > 1 and not badge:
+        d.text((48, 80), f'{idx + 1}/{total}', font=news_font(40), fill=(201, 214, 245), anchor='lm')
+
+def news_lines(items, font, maxw):
+    out = []
+    for item in items:
+        txt, blue = (item, False) if isinstance(item, str) else (item[0], item[1] == 'blue')
+        for ln in wrap(txt.upper(), font, maxw): out.append((ln, blue))
+    return out
+
+def news_lower_third(im, d, sl, top):
+    """Red tab + light headline box + ticker, starting at y=top. Returns bottom y."""
+    tab = sl.get('tab', 'BREAKING NEWS').upper(); ft = news_font(66)
+    tw = int(ft.getlength(tab)); d.rounded_rectangle([36, top, 36 + tw + 52, top + 84], 6, fill=RED)
+    d.rectangle([36, top + 70, 36 + tw + 52, top + 84], fill=RED); d.text((62, top + 46), tab, font=ft, fill=(255, 255, 255), anchor='lm')
+    y = top + 84; fh = news_font(92); lines = news_lines(sl.get('headline', []), fh, PW - 72 - 60)
+    bh = 28 + len(lines) * 84 + 20
+    box = Image.new('RGBA', (PW - 72, bh)); bd = ImageDraw.Draw(box)
+    for k in range(bh):
+        t = k / max(1, bh - 1); c = tuple(int(a + (b - a) * t) for a, b in zip((244, 246, 250), (223, 228, 236)))
+        bd.line([(0, k), (PW - 72, k)], fill=c + (255,))
+    im.alpha_composite(box, (36, y)); d.rectangle([36, y, PW - 36, y + 5], fill=RED)
+    ly = y + 30
+    for ln, blue in lines:
+        d.text((66, ly), ln, font=fh, fill=BLUE if blue else INK, anchor='lt'); ly += 84
+    y += bh
+    if sl.get('ticker'):
+        y += 14; tag = sl.get('ticker_tag', 'QATAR').upper(); fk = news_font(46); kw = int(fk.getlength(tag)) + 52
+        d.rectangle([36, y, PW - 36, y + 70], fill=(5, 9, 26)); d.rectangle([36, y, 36 + kw, y + 70], fill=BLUE)
+        d.text((36 + kw // 2, y + 37), tag, font=fk, fill=(255, 255, 255), anchor='mm')
+        fi = news_font(38); x = 36 + kw + 24; items = [s.upper() for s in sl['ticker']]
+        for k, s in enumerate(items):
+            if x + fi.getlength(s) > PW - 50: break
+            if k: d.text((x, y + 37), '•', font=fi, fill=(143, 179, 255), anchor='lm'); x += 30
+            d.text((x, y + 37), s, font=fi, fill=(255, 255, 255), anchor='lm'); x += int(fi.getlength(s)) + 16
+        y += 70
+    return y
+
+def news_footer(d):
+    d.text((36, PH - 52), 'Every listing. Every lead. ', font=F('m', 30), fill=(201, 214, 245), anchor='lm')
+    d.text((36 + F('m', 30).getlength('Every listing. Every lead. '), PH - 52), 'One CRM.', font=F('xb', 30), fill=(255, 255, 255), anchor='lm')
+    t2 = ' · Free trial, no card'; f2 = F('m', 30); f1 = F('xb', 30)
+    d.text((PW - 36, PH - 52), t2, font=f2, fill=(201, 214, 245), anchor='rm')
+    d.text((PW - 36 - f2.getlength(t2), PH - 52), 'onelinker.ai', font=f1, fill=(255, 255, 255), anchor='rm')
+
+def news_screen(im, sl, box):
+    """CRM screen as a floating card inside box=(x0,y0,x1,y1)."""
+    img = site_img(sl['screen'])
+    if sl.get('crop'):
+        x0, y0, x1, y1 = sl['crop']; img = img.crop((int(x0 * img.width), int(y0 * img.height), int(x1 * img.width), int(y1 * img.height)))
+    if np.array(img.getchannel('A')).min() > 250: img = rounded(img, max(12, img.width // 50))
+    sh = fit(img, box[2] - box[0], box[3] - box[1]); x = (box[0] + box[2]) // 2 - sh.width // 2; y = (box[1] + box[3]) // 2 - sh.height // 2
+    s, off = shadow(sh.size, 18, 36, 120); im.alpha_composite(s, (x - off, y - off)); im.alpha_composite(sh, (x, y))
+
+def news_slide(sl, logo, idx, total):
+    lay = sl['layout']; im = news_bg(); d = ImageDraw.Draw(im)
+    if lay == 'news_cover':
+        ph_h = 860
+        if sl.get('photo'):
+            ph = cover_fill(news_photo(sl['photo']), PW, ph_h, tuple(sl.get('focus', (0.5, 0.4)))).convert('RGBA')
+            g = np.zeros((ph_h, PW, 4), np.uint8); g[..., :3] = DARK
+            yy = np.linspace(0, 1, ph_h)
+            g[..., 3] = (255 * np.clip(np.maximum(0.75 - yy * 6, (yy - 0.62) / 0.38), 0, 1))[:, None].astype(np.uint8)
+            ph.alpha_composite(Image.fromarray(g, 'RGBA')); im.alpha_composite(ph, (0, 0))
+        if sl.get('screen'): news_screen(im, sl, (sl.get('screen_box') or (120, 170, 960, 800)))
+        d = ImageDraw.Draw(im); news_top(im, d, logo, sl, idx, total)
+        news_lower_third(im, d, sl, ph_h - 20 - (84 if len(sl.get('headline', [])) > 2 else 0)); news_footer(d)
+    elif lay == 'news_story':
+        news_top(im, d, logo, sl, idx, total); y = 150
+        if sl.get('photo'):
+            ph = rounded(cover_fill(news_photo(sl['photo']), PW - 72, 430, tuple(sl.get('focus', (0.5, 0.4)))).convert('RGBA'), 18)
+            im.alpha_composite(ph, (36, y)); y += 450
+        tag = sl.get('tag')
+        if tag:
+            ft = news_font(44); tw = int(ft.getlength(tag.upper()))
+            d.rectangle([36, y, 36 + tw + 36, y + 58], fill=RED); d.text((54, y + 31), tag.upper(), font=ft, fill=(255, 255, 255), anchor='lm'); y += 76
+        fh = news_font(96 if not sl.get('photo') else 84)
+        for ln, blue in news_lines(sl.get('headline', []), fh, PW - 72):
+            d.text((36, y), ln, font=fh, fill=(143, 179, 255) if blue else (255, 255, 255), anchor='lt'); y += int(fh.size * 0.92)
+        if sl.get('sub'):
+            y += 14
+            for ln in wrap(sl['sub'], F('m', 36), PW - 72): d.text((36, y), ln, font=F('m', 36), fill=(201, 214, 245), anchor='lt'); y += 50
+        if sl.get('screen') and PH - 110 - (y + 30) > 220: news_screen(im, sl, (60, y + 30, PW - 60, PH - 110))
+        d = ImageDraw.Draw(im); d.line([(36, PH - 96), (PW - 36, PH - 96)], fill=(40, 60, 120), width=2); news_footer(d)
+    else:  # news_cta
+        news_top(im, d, logo, sl, idx, total)
+        lg = fit(logo, 150, 150); disc = Image.new('RGBA', (200, 200), (0, 0, 0, 0)); ImageDraw.Draw(disc).ellipse([0, 0, 199, 199], fill=(255, 255, 255))
+        disc.alpha_composite(lg, ((200 - lg.width) // 2, (200 - lg.height) // 2)); im.alpha_composite(disc, (PW // 2 - 100, 230))
+        y = 480; fh = news_font(130)
+        for ln, blue in news_lines(sl.get('headline', ['Every listing.', ['Every lead.', 'blue']]), fh, PW - 120):
+            d.text((PW // 2, y), ln, font=fh, fill=(143, 179, 255) if blue else (255, 255, 255), anchor='mt'); y += 122
+        y += 30; bt = sl.get('button', 'Start free trial'); fb = F('xb', 48); bw = int(fb.getlength(bt)) + 120
+        d.rounded_rectangle([PW // 2 - bw // 2, y, PW // 2 + bw // 2, y + 104], 52, fill=BLUE); d.text((PW // 2, y + 53), bt, font=fb, fill=(255, 255, 255), anchor='mm')
+        y += 150; d.text((PW // 2, y), 'onelinker.ai', font=F('xb', 54), fill=(255, 255, 255), anchor='mt')
+        d.text((PW // 2, y + 74), sl.get('sub', 'The real estate CRM built for agencies in Qatar'), font=F('m', 34), fill=(201, 214, 245), anchor='mt')
+        try:
+            qr = site_img('assets/mockups/logo/signup-qr.png')
+        except Exception:
+            try: qr = site_img('signup-qr.png')
+            except Exception: qr = None
+        if qr is not None:
+            q = fit(qr, 190, 190); card = Image.new('RGBA', (q.width + 28, q.height + 28), (0, 0, 0, 0))
+            ImageDraw.Draw(card).rounded_rectangle([0, 0, card.width - 1, card.height - 1], 18, fill=(255, 255, 255)); card.alpha_composite(q, (14, 14))
+            im.alpha_composite(card, (PW // 2 - card.width // 2, y + 140))
+    return im.convert('RGB')
+
 def post_slide(sl, logo, idx, total):
     lay = sl.get('layout', 'feature')
+    if lay.startswith('news'): return news_slide(sl, logo, idx, total)
     if lay == 'statement':
         arr = np.zeros((PH, PW, 4), np.uint8)
         yy = np.linspace(0, 1, PH)[:, None]; xx = np.linspace(0, 1, PW)[None, :]
